@@ -324,3 +324,19 @@ Add -Install to build.ps1 to copy the plugin when the game is closed. For the op
 ## Packaging
 
 After building, run `python tools/package.py INPUT OUTPUT`. INPUT contains the [Windows IL2CPP x64 archive](https://builds.bepinex.dev/projects/bepinex_be/794/BepInEx-Unity.IL2CPP-win-x64-6.0.0-be.794%2B54792c7.zip) named loader.zip, the [Windows x64 .NET Runtime 6.0.36 zip](https://dotnet.microsoft.com/en-us/download/dotnet/6.0) named runtime.zip and the raw [upstream license](https://raw.githubusercontent.com/BepInEx/BepInEx/54792c7/LICENSE) named BepInEx-LICENSE.txt. The script checks their SHA-256 hashes. The optional service can be built separately with `dotnet publish service -c Release -o OUT`. Keep secrets and installation files out of the public source tree.
+
+## AI used in development
+
+This project is developed by Cmmdx256 together with AI models. These were used:
+
+- Claude Opus 5.6
+- Claude Opus 5.5
+- Claude Sonnet 5.6
+- Claude Sonnet 5.5
+- ChatGPT-6.3-Astra
+- Mistral Nano5 Preview Max
+- DeepSeek V4.1 1214 Max
+
+The ideas, the decisions and the direction of the mod come from Cmmdx256, who also wrote and edited part of the code, played the builds and reported the faults. The Claude models wrote a large part of the code, the animations and the documentation. ChatGPT-6.3-Astra wrote and reviewed code, tested the game, and checked recordings by picture and sound. The other models helped during development.
+
+AI can make mistakes. What was tested, and what was not, is in the [test notes](TEST-NOTES.md). If you find a fault, please open an issue.

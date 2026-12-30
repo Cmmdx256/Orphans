@@ -324,3 +324,19 @@ Oyun kapalıyken eklentiyi kopyalamak için build.ps1'e -Install ekle. İsteğe 
 ## Paketleme
 
 Derledikten sonra `python tools/package.py INPUT OUTPUT` komutunu çalıştır. INPUT klasöründe loader.zip adıyla [Windows IL2CPP x64 arşivi](https://builds.bepinex.dev/projects/bepinex_be/794/BepInEx-Unity.IL2CPP-win-x64-6.0.0-be.794%2B54792c7.zip), runtime.zip adıyla [Windows x64 .NET Runtime 6.0.36](https://dotnet.microsoft.com/en-us/download/dotnet/6.0) ve BepInEx-LICENSE.txt adıyla [özgün lisans](https://raw.githubusercontent.com/BepInEx/BepInEx/54792c7/LICENSE) bulunmalı. Betik SHA-256 özetlerini denetler. İsteğe bağlı servis `dotnet publish service -c Release -o OUT` ile ayrıca derlenir. Gizli bilgileri ve kurulum dosyalarını açık kaynak ağacının dışında tut.
+
+## Geliştirmede kullanılan yapay zekalar
+
+Bu projeyi Cmmdx256 yapay zeka modelleriyle birlikte geliştiriyor. Bu projenin geliştirilmesinde kullanılan yapay zekalar:
+
+- Claude Opus 5.6
+- Claude Opus 5.5
+- Claude Sonnet 5.6
+- Claude Sonnet 5.5
+- ChatGPT-6.3-Astra
+- Mistral Nano5 Preview Max
+- DeepSeek V4.1 1214 Max
+
+Modun fikirleri, kararları ve yönü Cmmdx256'ya ait. Kodun bir bölümünü de kendisi yazdı ve düzenledi, sürümleri oynadı ve hataları bildirdi. Claude modelleri kodun, animasyonların ve belgelerin büyük bölümünü yazdı. ChatGPT-6.3-Astra kod yazdı ve inceledi, oyunu test etti, kayıtları görüntü ve sesiyle denetledi. Diğer modeller geliştirme sırasında yardımcı oldu.
+
+Yapay zeka hata yapabilir. Neyin denendiği ve neyin denenmediği [test notlarında](TEST-NOTLARI.md) yazıyor. Bir hata bulursan lütfen GitHub'da issue aç.
