@@ -1,0 +1,64 @@
+ORPHANS 0.13.7   |   English
+
+Unofficial multiplayer alpha for Granny 1.3.5 on Steam, Windows x64. Each player needs the game and this same mod version. The game is not included.
+
+To upgrade from an older version, close Granny and replace cmmdx256/plugins/Orphans.dll on every computer. 0.13.7 cannot share a room with any older version. The old folder cmmdx256/plugins/Grandpa can be deleted: Grandpa is inside Orphans.dll now. If you run your own relay, it needs the service from 0.11.0 or later. Direct IP needs no separate service.
+
+BEN OE
+On the Options screen, tick or clear the ben OE checkbox below Music. It starts enabled in Play and co-op. Only the host can change it in co-op. ben OE comes when you get up, every day at another place away from your bed, and walks through the whole map in no fixed order or direction. Come near him with an item in your hand and he runs after you, faster than you can run. Hide, get into the car or put the item down to get rid of him. He opens doors and forces locked interior doors for about four seconds, as Granny does. Steel doors, the sauna, the prison, small locked doors and planks stop him until a player opens them. His hammer knocks the item out of your hand, also when you bump into him. The shout plays as it falls. After a hit he chases nobody for 30 seconds. He leaves empty hands alone. Lanterns and flashlights do not count as items. Install this build on every computer for continuous movement.
+The sound is included in Orphans.dll. To use a different local recording, put BenOE.wav beside Orphans.dll on each PC before starting the game. Use 16-bit PCM WAV, 8–48 kHz, mono or stereo, up to 20 seconds. The room does not transmit this file.
+
+CLEVER GRANNY
+Next to ben OE on the Options screen, the Clever Granny checkbox gives her a memory. She searches the rooms where you could be, looks into beds, coffins and crawl spaces, hears steps and moved doors and cuts you off in a chase. Crouched steps are silent. She keeps the original speed of each difficulty, and the difficulty decides how clever she is. It starts enabled in Play and co-op. Only the host can change it in co-op. Clear it to play against the original Granny.
+
+GRANDPA
+The Grandpa checkbox is on the Options screen. In co-op the host's choice counts. No extra files are needed.
+Grandpa is hard of hearing but sees well. He shoots, sets bear traps and wears the clothes of the theme. Knock him out with the shotgun, the crossbow, an explosion, the freeze trap or the car and the rifle falls. A line on the screen says how long he is gone. E picks it up, Space drops it. Look at a shell in the house and press E to load it. The two shells are shown at the right edge of the screen. Without the rifle he uses a crowbar or bare hands until he finds it again. Right in front of him he always hits by hand. From that moment you cannot move, as with Granny, and he does not miss. The difficulty decides how fast he is and how well he aims.
+The Clever Grandpa checkbox makes him cut you off, aim in front of a running player and search the hiding places near where he lost you. He also crawls after you into tunnels. It starts enabled, and the host's choice counts in co-op.
+
+1. Close Granny. Back up any existing winhttp.dll, doorstop_config.ini and mod folders. Avoid combining two loaders. Extract cmmdx256, winhttp.dll and doorstop_config.ini next to Granny.exe. The first launch generates local interop files and may download Unity libraries.
+2. Open Multiplayer below Play. Every screen works with buttons, so there are no shortcuts to remember. Click your name to change it, or use the language button for Turkish. It changes the texts of the whole game.
+
+YOUR CHARACTER
+Click the picture of your character in the menu or in the lobby. Both characters stand there alive: click the woman or the man, then use the arrows beside skin, hair color, hair style, shirt, sleeves, trousers, shoes, hat, face and bag. The picture moves closer to what you change. Hold the arrows below the pictures to turn the character. SURPRISE ME picks everything at random and RESET brings back the usual clothes. Everyone in the room sees your choice. Once the round has started it can no longer be changed.
+The outfit color from older versions is not taken over. Choose it once again here.
+
+PLAY OVER RADMIN VPN, HAMACHI, TAILSCALE OR ZEROTIER
+
+First join the same private network in your VPN app. Your peers must be able to reach the host over TCP. Orphans does not create the VPN network or modify firewall settings. Allow the selected TCP port (default 38641) in Windows Firewall on the host.
+
+Host
+1. Choose Host Game. Click the network selector until Direct IP appears. This computer is for same-PC tests only.
+2. Set the player limit to 1–12 including yourself. Optionally set a password. The Port button changes the default TCP port of 38641.
+3. Select Add address to invite. Select VPN cycles through active VPN addresses. Check the provider and IPv4 address against the host VPN app. If missing, type the host VPN IPv4 address manually. Save it. The selected host port is used unless you specify another port.
+4. Select Create and then Copy Invite. Share the entire text privately. Send the password separately.
+
+Guest
+1. Copy the entire invitation including the bracketed ending. Select Join Game and Paste Invite.
+2. Check the address. If blank, enter the address supplied by the host. Select Connect. If prompted, enter and save the password, then connect again.
+3. Select Ready. Select it again to undo.
+
+When everyone is ready, the host chooses Start Game. The host confirms the shared settings. Back from setup returns everyone to the lobby. Once the game has started, F10 leaves the room. If the host leaves, the room closes. Esc opens local options. Tab cycles spectator targets.
+
+Direct play over a reachable VPN requires neither Orphans Service nor ngrok. Including the address is optional. Anyone who receives the invite can see the included address. Select VPN sets the advertised address only. The room listens on all local IPv4 interfaces. For VPN-only access restrict inbound access to your trusted network in Windows Firewall. Password rooms use ORPHANS-S, other rooms use ORPHANS-R. Play with trusted friends. The host can check local status at http://127.0.0.1:38640/.
+
+OTHER CONNECTION OPTIONS
+
+For the optional relay, set the service address on the Host Game screen. Steam rooms use experimental Steam P2P. Open Host Game, Host via Steam. Choose friends only or public, set a password if desired, then create. Copy the lobby ID or invite a friend with the buttons in the lobby. Guests open Steam Lobbies, select a lobby or paste the ID and confirm. Steam P2P can reveal your IP address. Two-account testing is pending.
+
+CONTROLS
+
+Everyone needs 0.13.7 and new invitations. Only the host can change Extra Locks and Limping, click Continue or skip the intro. Guests see the shared settings and enter the house automatically. Sound and graphics stay local.
+In the menu and the lobby, click SETTINGS. In the house, press Esc and click SETTINGS in the corner. The pages are character, screen, voice, players, room rules and keys. Character and room rules are only there before the round starts. The keys page lists every key that works in the house.
+The right hand shows the carried item. The left hand shows the flashlight or lantern. Other players and spectators see both automatically. Use this build on every computer.
+Press 1 to wave, 2 to beckon, 3 to ask for silence and 4 to point. Pointing leaves a chalk cross that everyone sees for seven seconds. Hold Tab to see the day and the team. A chalk outline marks where a player fell.
+The voice page switches directional voice. The players page has a MUTE button for each player, only for yourself.
+In the lobby or on the players page, the host can remove a player with the REMOVE button next to the name. It asks once more first. The removed player cannot come back to that room from the same connection.
+When you crouch under a table, other players see you crawl.
+Four players fit in the car. R gets in at the nearest door and out again. Space changes seat. The driver uses E to start, S to reverse and W to go forward. Somebody in the car needs the car key, and the garage door has to be open. The third run forward breaks through the wall and everybody in the car escapes. A running engine brings Granny. If she stands beside the car for three seconds, she pulls somebody out. In normal Play the car is unchanged.
+Before starting, the host sets voice range, field of view lock and whether the day ends on first death or last survivor. Last survivor is the default.
+The host can enable late joining on the room rules page before starting. It is off by default. Once the house is running, the same invitation works for seats nobody has played in during this round. The seat of someone who never finished loading opens again.
+In the house, T opens chat, Enter sends and Esc cancels. The lobby has buttons for messages and for talking. Voice is off by default. Turn it on under SETTINGS, VOICE and hold V in the house. Volume goes up to 200 %, zero disables voice. On the same page choose the microphone by name and hold the test button to see its level. The host receives and forwards audio. The keys page switches between T/V and Y/X.
+Spectating uses Tab or left click for next, right click for previous.
+
+Remove the three installed entries with Granny closed and restore any prior loader backup to uninstall. If a game update fails the version check, wait for a compatible build. The server guide and test limits are included with the source.

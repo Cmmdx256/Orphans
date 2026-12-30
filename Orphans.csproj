@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Version>0.13.7</Version><TargetFramework>net6.0</TargetFramework>
+    <LangVersion>latest</LangVersion><GameDir Condition="'$(GameDir)' == ''">..</GameDir>
+    <LoaderDir Condition="Exists('$(GameDir)/cmmdx256/core')">$(GameDir)/cmmdx256</LoaderDir>
+    <LoaderDir Condition="'$(LoaderDir)' == ''">$(GameDir)/BepInEx</LoaderDir>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Deterministic>true</Deterministic>
+    <PathMap>$(MSBuildProjectDirectory)=/Orphans</PathMap>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="*.cs"/>
+    <EmbeddedResource Include="Models/TravellerMale.bin" LogicalName="Orphans.TravellerMale"/>
+    <EmbeddedResource Include="Models/Traveller.bin" LogicalName="Orphans.Traveller"/>
+    <EmbeddedResource Include="Models/Wardrobe.bin" LogicalName="Orphans.Wardrobe"/>
+    <EmbeddedResource Include="Models/BenOE.bin" LogicalName="Orphans.BenOE"/>
+    <EmbeddedResource Include="Models/BenOE.label" LogicalName="Orphans.BenOE.label"/>
+    <EmbeddedResource Include="Models/Granny.label" LogicalName="Orphans.Granny.label"/>
+    <EmbeddedResource Include="Models/Grandpa.label" LogicalName="Orphans.Grandpa.label"/>
+    <EmbeddedResource Include="Models/GrandpaWits.label" LogicalName="Orphans.GrandpaWits.label"/>
+    <EmbeddedResource Include="Models/BenOE.wav" LogicalName="Orphans.BenOE.wav"/>
+    <EmbeddedResource Include="Models/Opening.wav" LogicalName="Orphans.Opening.wav"/>
+    <EmbeddedResource Include="Models/Impact.wav" LogicalName="Orphans.Impact.wav"/>
+    <EmbeddedResource Include="Models/Grandpa/*.bin" LogicalName="Orphans.Grandpa.%(Filename)%(Extension)"/>
+    <EmbeddedResource Include="Models/Grandpa/*.wav" LogicalName="Orphans.Grandpa.%(Filename)%(Extension)"/>
+    <Reference Include="$(LoaderDir)/core/0Harmony.dll;$(LoaderDir)/core/BepInEx*.dll;$(LoaderDir)/core/Il2CppInterop*.dll;$(LoaderDir)/interop/UnityEngine.*.dll;$(LoaderDir)/interop/Assembly-CSharp.dll;$(LoaderDir)/interop/Il2Cppmscorlib.dll;$(LoaderDir)/interop/Il2CppSystem*.dll">
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

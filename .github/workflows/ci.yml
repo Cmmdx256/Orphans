@@ -1,0 +1,21 @@
+name: Orphans CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+      - name: Run protocol and queue tests
+        run: dotnet run --project tests/Tests.csproj -c Release
+      - name: Build relay service
+        run: dotnet build service/Orphans.Service.csproj -c Release --nologo

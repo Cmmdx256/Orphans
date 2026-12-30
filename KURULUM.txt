@@ -1,0 +1,64 @@
+ORPHANS 0.13.7   |   Türkçe
+
+Granny 1.3.5 Steam, Windows x64 için resmî olmayan çok oyunculu alfa sürümüdür. Herkesin kendi oyununa ve aynı mod sürümüne ihtiyacı var. Paket oyunu içermez.
+
+Daha eski bir sürümden geçiyorsan oyun kapalıyken tüm bilgisayarlardaki cmmdx256/plugins/Orphans.dll dosyasını yenile. 0.13.7 hiçbir eski sürümle aynı odaya giremez. Eski cmmdx256/plugins/Grandpa klasörünü silebilirsin, dede artık Orphans.dll içinde. Kendi aktarıcısını çalıştıranın servisi 0.11.0 veya daha yeni olmalı. Doğrudan bağlantı için ayrı servis gerekmez.
+
+BEN OE
+Options ekranında Music’in altındaki ben OE kutusunu işaretle veya işareti kaldır. Karşılaşma normal Play ve co-op için başlangıçta açıktır. Co-op'ta seçimi kurucu yapar. ben OE her gün sen yataktan kalkınca, yatağından uzakta başka bir yerden çıkar ve tüm haritayı yürüyerek dolaşır. Sabit bir sırası ya da yönü yoktur, bazen geri de döner. Elinde eşyayla yaklaşırsan peşinden koşar ve senden hızlıdır. Saklanırsan, arabaya binersen ya da eşyayı bırakırsan vazgeçer. Kapıları açar, kilitli iç kapıları Granny gibi yaklaşık dört saniye zorlayıp geçer. Çelik kapı, sauna, hapishane, kilitli küçük kapılar ve kalaslar bir oyuncu açana kadar onu durdurur. Yetişince ya da ona çarptığında çekiçle eşyanı düşürür ve ses eşya düşerken çalar. Vurduktan sonra 30 saniye kimseyi kovalamaz. Eli boş olana dokunmaz. Gaz lambası ve el feneri eşya sayılmaz. Sürekli dolaşma için herkes bu paketi kurmalı.
+Ses efekti Orphans.dll içinde hazır. Farklı bir kayıt kullanmak için oyunu açmadan önce her bilgisayarda BenOE.wav dosyasını Orphans.dll ile aynı klasöre koy. Kayıt en fazla 20 saniyelik, 8–48 kHz, 16 bit PCM WAV biçiminde olmalı. Mono ve stereo desteklenir. Oda bu dosyayı diğer oyunculara göndermez.
+
+CLEVER GRANNY
+Options ekranında ben OE'nin yanındaki Clever Granny (Türkçede Zeki Granny) kutusu ona hafıza kazandırır. Olabileceğin odaları arar, yatakların, sandıkların ve sürünme yerlerinin içine bakar, adımları ve yeri değişen kapıları fark eder, kovalarken önünü keser. Çömelerek yürürsen adımların duyulmaz. Her zorlukta oyunun kendi hızıyla yürür, ne kadar zeki olduğunu da zorluk belirler. Normal Play ve co-op için başlangıçta açıktır. Co-op'ta seçimi kurucu yapar. İşareti kaldırırsan orijinal Granny ile oynarsın.
+
+DEDE
+Dede kutusu Options ekranındadır. Co-op'ta seçimi kurucu yapar. Ek dosya gerekmez.
+Dede ağır işitir ama iyi görür. Tüfekle ateş eder, ayı kapanı kurar ve temaya göre giyinir. Pompalı tüfek, arbalet, patlama, buz tuzağı ya da arabayla bayıltırsan tüfeği düşer. Kaç dakika yok olacağı ekranda yazar. E ile alır, Boşluk ile bırakırsın. Evdeki bir mermiye bakıp E'ye basarak doldurursun. İki mermisi ekranın sağ kenarında resimle görünür. Tüfeği yokken levyeyle ya da çıplak elle saldırır, bulunca yine ateş eder. Dibindeysen elinde tüfek olsa bile eliyle vurur. Vurmaya başladığı an Granny'de olduğu gibi kıpırdayamazsın ve ıskalamaz. Ne kadar hızlı olduğunu ve ne kadar iyi nişan aldığını zorluk belirler.
+Clever Grandpa (Türkçede Zeki Dede) kutusu açıkken önünü keser, koşan oyuncunun önüne nişan alır ve seni kaybettiği yerin yakınındaki saklanma yerlerine bakar. Tünellere de peşinden girer. Başlangıçta açıktır, co-op'ta seçimi kurucu yapar.
+
+1. Granny'yi kapat. Önceki winhttp.dll, doorstop_config.ini ve mod klasörlerini yedekle. İki yükleyiciyi aynı anda çalıştırma. Arşivdeki cmmdx256 klasörünü, winhttp.dll ve doorstop_config.ini dosyalarını Granny.exe yanına çıkar. İlk açılışta yerel bağlantı dosyaları oluşturulur ve Unity kütüphaneleri indirilebilir.
+2. Play altından Çok Oyunculu'yu aç. Bütün ekranlar düğmelerle çalışır, ezberleyeceğin bir kısayol yok. Adını değiştirmek için adına tıkla. Türkçe için TÜRKÇE düğmesine bas. Oyunun bütün yazıları değişir.
+
+KARAKTERİN
+Menüde veya lobide karakterinin resmine tıkla. İki karakter de karşında canlı durur. Kadına ya da erkeğe tıkla, sonra ten, saç rengi, saç modeli, tişört, kol, pantolon, ayakkabı, şapka, yüz ve çanta satırlarındaki oklarla istediğin gibi giydir. Resim, değiştirdiğin yere yaklaşır. Resimlerin altındaki okları basılı tutarak karakteri döndürürsün. RASTGELE hepsini rastgele seçer, SIFIRLA ilk kıyafete döner. Seçimini odadaki herkes görür. Oyun başladıktan sonra değiştirilemez.
+Eski sürümlerdeki kıyafet rengi aktarılmaz. Burada bir kez yeniden seç.
+
+RADMIN VPN, HAMACHI, TAILSCALE VEYA ZEROTIER İLE OYNA
+
+Önce herkes aynı VPN uygulamasında aynı özel ağa katılsın. Kurucu ve konuk arasında doğrudan TCP bağlantısı kurulabilmeli. VPN uygulaması ayrı çalışır. Orphans ağ oluşturmaz ve güvenlik duvarını değiştirmez. Hostta Windows güvenlik duvarında seçilen TCP portuna (varsayılan 38641) izin ver.
+
+Kurucu
+1. Oda Kur'u seç. Üstteki ağ seçeneğine tıklayıp Doğrudan IP'ye geç. Bu bilgisayar seçeneği yalnızca yerel test içindir.
+2. Oyuncu sayısını kurucu dahil 1–12 arasında ayarla. İstersen şifre belirle. Portu Port düğmesiyle değiştirebilirsin. Varsayılan TCP portu 38641.
+3. Davete adres ekle'yi seç. VPN seç ile etkin sanal ağlar arasında geçiş yap. Uygulama adını ve gösterilen IPv4 adresini kontrol et. VPN görünmüyorsa kurucunun VPN uygulamasında görünen IPv4 adresini elle gir. Kaydet'e bas. Portu yazmazsan mod seçtiğin kurucu portunu ekler.
+4. Oluştur'a, ardından Daveti Kopyala'ya bas. Metnin tamamını arkadaşlarınla özel olarak paylaş. Şifreyi ayrıca gönder.
+
+Katılımcı
+1. Köşeli parantezli son bölüm dahil davetin tamamını kopyala. Odaya Katıl'a, ardından Daveti Yapıştır'a bas.
+2. Adresi kontrol et. Alan boşsa kurucunun gönderdiği adresi gir. Bağlan'a bas. Şifre istenirse girip kaydet ve Bağlan'a tekrar bas.
+3. Lobide Hazırım'a bas. Tekrar basarak hazırlığını geri alabilirsin.
+
+Herkes hazır olunca kurucu Başlat'ı seçer. Oyun ayarlarını kurucu onaylar. Ayarlardaki Geri herkesi lobiye döndürür. Oyun başladıktan sonra F10 odadan çıkar. Kurucu ayrılırsa oda kapanır. Esc yerel seçenekleri açar. İzleyiciler Tab ile hedef değiştirir.
+
+Bu ağlarda doğrudan bağlantı için Orphans Service ve ngrok gerekmez. Adresi davete eklemek isteğe bağlıdır. Eklenen adresi daveti alan herkes görebilir. VPN seç yalnızca davete eklenecek adresi belirler. Oda tüm yerel IPv4 arayüzlerinde dinler. Bağlantıyı sınırlandırmak istersen Windows güvenlik duvarında yalnızca güvendiğin VPN ağına izin ver. Şifreli odalarda ORPHANS-S, diğerlerinde ORPHANS-R kullanılır. Yalnızca güvendiğin kişilerle oyna. Kurucu yerel durum ekranını http://127.0.0.1:38640/ adresinde açabilir.
+
+DİĞER BAĞLANTI SEÇENEKLERİ
+
+İsteğe bağlı aktarıcıyı kullanmak için Oda Kur ekranında sunucu adresini gir. Steam seçeneği deneysel P2P kullanır. Oda Kur ekranından Steam ile kur'u seç. Arkadaşlar veya herkese açık seçeneğini belirle. İstersen şifre ekle. Odayı oluşturduktan sonra lobideki düğmelerle kimliği kopyalar veya arkadaşını davet edersin. Konuk Steam Lobileri'ni açıp lobiyi seçer veya kimliği yapıştırıp onaylar. Steam P2P karşı tarafa IP adresini gösterebilir. İki Steam hesabıyla henüz denenmedi.
+
+KONTROLLER
+
+Herkes 0.13.7 kurmalı. Yeni davet oluştur. Extra Locks ve Limping ayarlarını yalnızca kurucu değiştirir. Continue sadece kurucuda görünür. Diğer oyuncular ayarları görür ve kurucu başlatınca otomatik katılır. Giriş sahnesini yalnızca kurucu atlayabilir. Ses ve grafik ayarları kişiseldir.
+Menüde ve lobide AYARLAR düğmesine bas. Evde Esc'e bas, köşedeki AYARLAR düğmesine tıkla. Sayfalar karakter, görüntü, ses, oyuncular, oda kuralları ve tuşlardır. Karakter ve oda kuralları yalnız oyun başlamadan önce görünür. Tuşlar sayfası evde çalışan bütün tuşları gösterir.
+Sağ elde taşınan eşya, sol elde el feneri veya gaz lambası görünür. Diğer oyuncular ve izleyiciler iki eli otomatik olarak görür. Her bilgisayara bu paketi kurun.
+1 el sallar, 2 çağırır, 3 sus işareti yapar, 4 gösterir. Gösterdiğin yerde herkesin yedi saniye gördüğü bir tebeşir çarpısı kalır. Tab basılıyken günü ve takımı görürsün. Düşen oyuncunun yerinde tebeşir silueti kalır.
+Ses sayfasında konumsal sesi açıp kapatırsın. Oyuncular sayfasındaki SUSTUR düğmesi o oyuncuyu yalnızca senin için susturur.
+Kurucu lobide veya oyuncular sayfasında adın yanındaki ÇIKAR düğmesiyle bir oyuncuyu odadan çıkarabilir. Düğme önce bir kez daha sorar. Çıkarılan oyuncu aynı bağlantıdan o odaya geri giremez.
+Masa altında çömelince diğer oyuncular seni emeklerken görür.
+Arabaya dört kişi binebilir. R en yakın kapıdan bindirir ve indirir. Space koltuk değiştirir. Sürücü E ile çalıştırır, S ile geri, W ile ileri gider. Arabadakilerden birinde araba anahtarı olmalı ve garaj kapısı açılmış olmalı. Üçüncü ileri gidiş duvarı yıkar ve arabadaki herkes kaçar. Çalışan motor Granny'yi çağırır. Arabanın yanında üç saniye durursa birini dışarı çeker. Normal Play'de araba değişmedi.
+Kurucu oyundan önce ses mesafesini, görüş açısı kilidini ve günün ilk ölümde mi yoksa son ölümde mi biteceğini seçebilir. Varsayılan son hayatta kalan modudur.
+Kurucu, oda kuralları sayfasında sonradan katılmayı açabilir. Başlangıçta kapalıdır. Ev yüklendiğinde aynı davetle katılabilirsin. Yalnızca o turda kimsenin oynamadığı koltuklar açılır. Yüklemesi hiç bitmeyen birinin koltuğu yeniden boşalır. Ayrılan kişinin eşyaları ve ölüm bilgisi yeni oyuncuya geçmez.
+Evde T sohbeti açar, Enter gönderir, Esc iptal eder. Lobide mesaj yazmak ve konuşmak için düğmeler var. Sesli sohbet başlangıçta kapalıdır. AYARLAR, SES sayfasında açıp evde V'ye basılı tut. Ses düzeyi 200'e kadar açılır, sıfırken mikrofon ve sesli sohbet kapanır. Aynı sayfada mikrofonu adıyla seçer, deneme düğmesini basılı tutarak düzeyini görürsün. Konuşmalar kurucu üzerinden iletilir. Tuşlar sayfası T/V ve Y/X arasında geçiş yapar.
+İzlerken Tab veya sol tık sonraki, sağ tık önceki hedefe geçer.
+
+Kaldırmak için oyunu kapatıp kurduğun üç öğeyi kaldır ve varsa önceki yükleyici yedeğini geri yükle. Oyun güncellemesi sürüm denetiminden geçmezse uyumlu sürümü bekle. Sunucu rehberi ve test kapsamı kaynak paketinde.
